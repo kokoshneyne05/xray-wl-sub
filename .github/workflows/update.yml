@@ -28,9 +28,7 @@ jobs:
 
       - name: Download latest Xray-core
         run: |
-          URL=$(curl -sSL https://api.github.com/repos/XTLS/Xray-core/releases/latest \
-            | python3 -c "import json,sys; print([a['browser_download_url'] for a in json.load(sys.stdin)['assets'] if a['name']=='Xray-linux-64.zip'][0])")
-          curl -sSL -o xray.zip "$URL"
+          curl -sSL -o xray.zip "https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip"
           mkdir -p bin && unzip -o -q xray.zip -d bin
           bin/xray version | head -1
 
