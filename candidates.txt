@@ -1,5 +1,7 @@
-#profile-title: TEST candidates 3
+#profile-title: TEST candidates 4
 #profile-update-interval: 1
-vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@136.234.36.148:64029?type=grpc&security=reality&fp=firefox&pbk=dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY&sid=ed2826587d6cd9a7&sni=bcfac2g.pl4.fernpath.top&serviceName=a3bc68a87656&spx=/#M01%20%7C%20Selectel%20%7C%20136.234.36.148
-vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=biliberda.spectrus.space&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d&fp=firefox#M02%20%7C%20Aeza%20Group%20%7C%20193.233.89.39%20%3F
-vless://1d25fbcb-7d94-4b21-a106-27c13210b1d7@185.86.147.182:10043?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=pic.rutubelist.ru&pbk=Ge-8rkiPNy1qAzhoOEjK3pnfWudo0MDMMtcdBXsEaxA&sid=0808cc6d4c0747a4&fp=firefox#M03%20%7C%20VK%20%7C%20185.86.147.182%20%3F
+vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=edge&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none&allowInsecure=0#P01%20%7C%20Aeza%20%7C%2094.228.173.228
+vless://3c461e58-f30d-4a5d-89e9-a312a61238fe@tr-entry.cedarcloud.site:2096?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=turkce.langio.online&pbk=VJk1hXMawx9hys25DMS1YEaF1hEeohQK_TgzUtaAYXQ&sid=12f3337c21e95265&fp=qq#P02%20%7C%20NetCrafters%20%7C%2045.86.75.62%20%3F
+vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=safari#P03%20%7C%20VK%20%7C%20185.86.147.85%20%3F
+vless://180cd345-0b25-4fb4-9d51-a7b9f65a9b03@46.243.233.48:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=4Wb2F1Ac28Vk5rr_iwh9rH8PNgpQKBvObwK32OMPnEA&security=reality&sni=sq8.vingrod.com&type=raw#P04%20%7C%20GLOBAL%20CLOUD%20%7C%2046.243.233.48
+vless://3c461e58-f30d-4a5d-89e9-a312a61238fe@45.86.75.64:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=hindi.langio.online&pbk=peF3XhVGjBNFAE5-vou58I9G4JPEmMmr0bfK7rrmFXc&sid=c4213760fc167b7c&fp=qq#P05%20%7C%20NetCrafters%20%7C%2045.86.75.64
