@@ -1,5 +1,11 @@
-#profile-title: TEST candidates 5
+#profile-title: TEST candidates 6
 #profile-update-interval: 1
+vless://0e33d2b7-eb2b-44ae-9c2d-d0ed469713a8@46.148.230.63:443?flow=xtls-rprx-vision&security=tls&sni=fr1.silalink.sbs&fp=ios#R01%20%7C%20Selectel%20%7C%2046.148.230.63
+vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@5.178.87.175:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=xYrThGldKzUkFujlSUe5PZ2wP1_SmiwOaEV6O0190g0&sid=c5f5c3a4dc1ef08c&sni=pivo.belka.tv#R02%20%7C%20Selectel%20%7C%205.178.87.175
+vless://333057a3-b7ba-43e7-9550-6c999d59ea90@194.156.119.162:443?mode=packet-up&path=%2Fexternal_api%2F&security=reality&encryption=none&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A2%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%7D&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&host=jitsi3.cdnvk.website&fp=firefox&type=xhttp&sni=jitsi3.cdnvk.website&sid=a1b2c3d4e5f60718&allowInsecure=0#R03%20%7C%20Beget%20%7C%20194.156.119.162
+vless://cce748a5-9857-452c-a944-8edb1d61fd44@155.212.219.243:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kiosktop.online&pbk=Xe-WCThkSFe1ObOUS0M1YQg_Nc-aUwkcze1JI10Awho&sid=a6781057ee47f9b7&fp=firefox#R04%20%7C%20Beget%20%7C%20155.212.219.243
+vless://aad8f18e-9ec8-42a7-8b9b-738b22ac9e18@81.163.22.118:443?encryption=none&type=grpc&security=reality&sni=get.videostreamer.ru&pbk=r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So&sid=cce3fa8e19a5df&spx=%2F&fp=edge#R05%20%7C%20RU%20%7C%2081.163.22.118
+vless://008a610f-71bd-4e5c-b5c8-a4ca39eca542@72.56.11.183:2066?flow=xtls-rprx-vision&security=reality&sni=google.com&fp=firefox&pbk=kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg&sid=1b2a3f#R06%20%7C%20Timeweb%20%7C%2072.56.11.183%20%3F
 vless://a4256f93-bffe-43e0-81ee-58139264e67f@103.71.20.99:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ru1.amanservice.online&pbk=JFQU5zIlnsFdnl5aKqugm0rFy0ddM89GLrOh9VQ4Dhc&sid=d1d23c4137d41d81&fp=firefox#Q01%20%7C%20AI%20Datacenter%20%7C%20103.71.20.99
 vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@82.148.239.211:443?security=tls&sni=de10-ru.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&fp=firefox&type=ws&host=de10-ru.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fde10&encryption=none#Q02%20%7C%20NetCrafters%20%7C%2082.148.239.211
 vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@178.236.254.198:443?security=tls&sni=nl4-ru.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&fp=firefox&type=ws&host=nl4-ru.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fnl4&encryption=none#Q03%20%7C%20NetCrafters%20%7C%20178.236.254.198
